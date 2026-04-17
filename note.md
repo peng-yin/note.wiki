@@ -1,0 +1,1 @@
+1. 熟练使用claude code、opencode等AI工具，实践SDD、TDD开发
