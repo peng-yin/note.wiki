@@ -1,5 +1,12 @@
 逐步从“纯执行开发”往“更高判断含量的技术岗位”移动。比如从单纯写业务代码，转到平台能力、架构治理、稳定性建设、数据链路、工程效率、[AI 协作](https://zhida.zhihu.com/search?content_id=779433880&content_type=Answer&match_order=1&q=AI+%E5%8D%8F%E4%BD%9C&zhida_source=entity)流程、AI 工程化这些方向；或者从纯开发，往技术方案、技术产品、解决方案、技术管理这种半技术半判断的位置走。
 
+第一，业务理解。以后代码本身会越来越容易生成，但“为什么要这么做、这样做对业务到底有没有价值、约束在哪、优先级怎么排”不会自动生成。越往后，懂业务上下文的人越值钱。
+
+第二，[系统拆解](https://zhida.zhihu.com/search?content_id=779433880&content_type=Answer&match_order=1&q=%E7%B3%BB%E7%BB%9F%E6%8B%86%E8%A7%A3&zhida_source=entity)和方案判断能力。不是会不会写某段代码，而是你能不能把复杂问题拆成清楚的模块，能不能判断哪些地方该抽象、哪些地方不该抽象，哪些技术债要还，哪些暂时不用还。这个能力是 senior 和单纯熟练工最核心的分水岭。 
+
+第三，AI 协作和验证能力。以后会用 AI 不是加分项，而是基础项。但真正值钱的不是“会不会让 AI 出结果”，而是“你能不能设定任务、约束输出、验证结果、把结果接入真实工作流”。说得再直一点，以后好的程序员不是不用AI，而是能比别人更稳定地把 AI 变成产出。  
+
+第四，[文档表达](https://zhida.zhihu.com/search?content_id=779433880&content_type=Answer&match_order=1&q=%E6%96%87%E6%A1%A3%E8%A1%A8%E8%BE%BE&zhida_source=entity)和跨团队推进能力。很多 30+ 技术人后面想往上走，卡的不是技术，而是表达。能不能把方案讲清楚，能不能把 trade-off 写明白，能不能让别人理解你的判断，能不能推动协作落地，这些东西以后只会越来越重要。
 
 AI coding 遇到的问题
 
