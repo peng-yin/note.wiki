@@ -1,3 +1,6 @@
+逐步从“纯执行开发”往“更高判断含量的技术岗位”移动。比如从单纯写业务代码，转到平台能力、架构治理、稳定性建设、数据链路、工程效率、[AI 协作](https://zhida.zhihu.com/search?content_id=779433880&content_type=Answer&match_order=1&q=AI+%E5%8D%8F%E4%BD%9C&zhida_source=entity)流程、AI 工程化这些方向；或者从纯开发，往技术方案、技术产品、解决方案、技术管理这种半技术半判断的位置走。
+
+
 AI coding 遇到的问题
 
 按照SDD的方式进行了开发，大部分的时间都花在
