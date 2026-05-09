@@ -1,3 +1,5 @@
+# 直接写在 prompt&Function Calling
+
 核心区别可以理解为：“让模型自己写文字” vs “让模型按结构触发能力”。
 
 直接写在 prompt
