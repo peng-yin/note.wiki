@@ -1,5 +1,5 @@
 
-这是一份专为面试设计的精简回答指南，采用“核心结论+通俗解释”结构，助你快速组织语言、流畅作答：
+
 
 ### 一、上下文管理（Context Engineering）
 - **有限窗口塞最多信息**：优先使用 `XML` 而非 `JSON`，XML 信息密度更高、更省 Token<sub index="1" url="https://zhuanlan.zhihu.com/p/1944462163109483408" title="上下文工程：让模型真正&ldquo;理解&rdquo;你的上下文 - 知乎专栏" snippet=""></sub>；剔除历史冗余，只保留核心指令与最新数据。
