@@ -67,3 +67,40 @@ sql:
 需求prd -> 仓库知识 -> fe工程知识 -> 全栈工程知识 -> 业务领域知识
 
 
+DTO = Data Transfer Object,数据传输对象。理解成「专门用来在网络上传输的纯数据结构」就行,等同于前端的 interface/type。
+
+ResponseVo<OrderDetailResponseDTO> detail(OrderDetailRequestDTO orderDetailRequestDto); // Java 是「类型在前,变量名在后」,跟 TS 反着写
+
+
+
+
+IntelliJ IDEA 
+
+在 IntelliJ IDEA 中，最快打开指定文件并定位到具体行号的方法是使用 “Navigate to File”（导航到文件） 功能。
+
+✅ 推荐方法：使用快捷键 Ctrl + Shift + N（Windows/Linux）或 Cmd + Shift + O（macOS）
+
+
+分库分表中间件
+
+
+什么是序列化/反序列化？
+
+序列化（Serialization）就是把对象转换成可传输格式的过程。
+
+反序列化（Deserialization）就是把传输格式还原成对象的过程。
+
+
+CPU、内存、I/O 是什么
+
+什么是阻塞/非阻塞
+
+
+DRC = Data Replication Center(数据复制/数据同步中心),阿里集团内的术语,本质上是基于数据库 Binlog 的数据异构同步链路。在你这个项目里,DRC 模块(amap-aos-tmp-merchant-order-drc)的职责是: 监听上游交易内核库(order_kernel) 的 Binlog 变更事件 → 经过 MetaQ(RocketMQ)分发 → 本服务消费消息 → 反向调用上游 HSF 拉详情 → 按商户维度异构写入本地 merchant 库。
+
+
+宽表 + JSON 大字段
+
+它不是一个开源中间件,而是阿里的内部数据通道(类似开源的 Canal + RocketMQ 组合)。面试时如果对方不在阿里背景下,用一句话翻译成"基于 Binlog + MQ 的订单数据异构同步服务"对方就能听懂。
+
+
