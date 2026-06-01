@@ -83,6 +83,7 @@ LangChain 是一个用于开发由大语言模型（LLM）驱动应用的框架�
 ・简单RAG：检索文档、生成提示词、获取LLM 答案
 ・摘要生成：输入用户文本，调用摘要提示词，返回结果
 ・信息抽取：从文本中提取结构化数据（如JSON）
+
 LangGraph
 LangGraph 是基于LangChain 构建的高级智能体系统库。它允许将工作流定义为图结构，节点为函数或LCEL 链，边为条件逻辑。最大优势是支持循环，可灵活实现任务重试、工具调用等，直到目标达成。LangGraph 显式管理应用状态，状态对象在节点间传
 递并不断更新。
@@ -91,6 +92,7 @@ LangGraph 是基于LangChain 构建的高级智能体系统库。它允许将工
 ・计划‑ 执行智能体：智能体制定计划，执行步骤，根据结果循环更新计划
 ・人类参与：流程可等待人工输入后决定下一步节点
 
+<img width="1402" height="566" alt="image" src="https://github.com/user-attachments/assets/84287fb5-4011-49da-95e9-a18787589286" />
 
 当应用流程清晰、可预测、线性时，选用LangChain（LCEL）；如果流程从A 到B 到C，无需回环，LangChain 是理想选择。
 
