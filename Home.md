@@ -13,10 +13,10 @@ AI 应用重点考察：重点考察 Agent、工具调用、评测和确定性�
 
 环境反馈：把报错变成 Agent 的判断线索
 
-TypeScript + React或Vue；
-Node.js/BFF，再掌握 Java、Go或Python中的一种；
-SQL、Redis、消息队列和接口设计；
-Docker、CI/CD、云部署、日志与监控；
-自动化测试、性能和安全；
-RAG、Agent、工具调用、流式交互及模型评测；
-能用AI编码工具，但必须能够审查和修复生成代码。
+1. TypeScript + React或Vue；
+1. Node.js/BFF，再掌握 Java、Go或Python中的一种；
+1. SQL、Redis、消息队列和接口设计；
+1. Docker、CI/CD、云部署、日志与监控；
+1. 自动化测试、性能和安全；
+1. RAG、Agent、工具调用、流式交互及模型评测；
+1. 能用AI编码工具，但必须能够审查和修复生成代码。
